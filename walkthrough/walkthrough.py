@@ -12,7 +12,6 @@ X, y = load_iris(return_X_y=True)
 a, b, c, d = train_test_split(
     X, y, test_size=.25, random_state=42, stratify=y
 )
-
 for estimator in [
     LogisticRegression(max_iter=1000),
     KNeighborsClassifier(5),
